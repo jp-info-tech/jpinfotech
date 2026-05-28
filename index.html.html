@@ -1,0 +1,509 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>JP INFOTECH | Premium Laptop Store Ahmedabad</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+scroll-behavior:smooth;
+}
+
+body{
+font-family:'Poppins',sans-serif;
+background:#07111F;
+color:white;
+overflow-x:hidden;
+}
+
+body::-webkit-scrollbar{
+width:10px;
+}
+
+body::-webkit-scrollbar-thumb{
+background:#F97316;
+border-radius:20px;
+}
+
+.top-disclaimer{
+background:#F97316;
+color:white;
+text-align:center;
+padding:10px;
+font-size:13px;
+font-weight:700;
+position:fixed;
+top:0;
+width:100%;
+z-index:1000;
+}
+
+nav{
+position:fixed;
+top:42px;
+left:0;
+width:100%;
+padding:18px 8%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+background:rgba(7,17,31,0.15);
+backdrop-filter:blur(18px);
+z-index:999;
+border-bottom:1px solid rgba(255,255,255,0.08);
+}
+
+.logo{
+font-size:32px;
+font-weight:800;
+color:white;
+}
+
+.logo span{
+color:#F97316;
+}
+
+nav ul{
+display:flex;
+gap:35px;
+list-style:none;
+}
+
+nav ul li a{
+text-decoration:none;
+color:white;
+font-weight:500;
+transition:0.3s;
+}
+
+nav ul li a:hover{
+color:#F97316;
+}
+
+.hero{
+min-height:100vh;
+display:flex;
+align-items:center;
+padding:170px 8% 100px;
+background:
+radial-gradient(circle at top left, rgba(249,115,22,0.18), transparent 30%),
+radial-gradient(circle at bottom right, rgba(255,120,0,0.15), transparent 35%),
+#07111F;
+}
+
+.hero-container{
+max-width:1300px;
+margin:auto;
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:70px;
+align-items:center;
+}
+
+.badge{
+display:inline-block;
+padding:10px 20px;
+border-radius:100px;
+background:rgba(249,115,22,0.15);
+border:1px solid rgba(249,115,22,0.3);
+color:#F97316;
+font-size:13px;
+letter-spacing:2px;
+margin-bottom:25px;
+}
+
+.hero h1{
+font-size:78px;
+line-height:1.05;
+margin-bottom:25px;
+font-weight:800;
+}
+
+.hero h1 span{
+background:linear-gradient(90deg,#F97316,#FDBA74);
+-webkit-background-clip:text;
+-webkit-text-fill-color:transparent;
+}
+
+.hero p{
+font-size:18px;
+line-height:1.8;
+color:rgba(255,255,255,0.72);
+margin-bottom:35px;
+}
+
+.hero-buttons{
+display:flex;
+gap:18px;
+flex-wrap:wrap;
+}
+
+.btn1,.btn2{
+padding:16px 34px;
+text-decoration:none;
+border-radius:16px;
+font-weight:700;
+transition:0.4s;
+}
+
+.btn1{
+background:linear-gradient(135deg,#F97316,#FDBA74);
+color:#07111F;
+box-shadow:0 10px 40px rgba(249,115,22,0.4);
+}
+
+.btn2{
+background:rgba(255,255,255,0.05);
+border:1px solid rgba(255,255,255,0.08);
+color:white;
+}
+
+.btn1:hover,.btn2:hover{
+transform:translateY(-6px);
+}
+
+.hero-image img{
+width:100%;
+border-radius:30px;
+box-shadow:0 30px 80px rgba(0,0,0,0.5);
+animation:float 5s ease-in-out infinite;
+}
+
+@keyframes float{
+0%{transform:translateY(0px)}
+50%{transform:translateY(-15px)}
+100%{transform:translateY(0px)}
+}
+
+section{
+padding:110px 8%;
+}
+
+.section-title{
+text-align:center;
+margin-bottom:70px;
+}
+
+.section-title h2{
+font-size:52px;
+margin-bottom:15px;
+}
+
+.section-title p{
+color:rgba(255,255,255,0.65);
+max-width:700px;
+margin:auto;
+line-height:1.8;
+}
+
+.services-grid,.product-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:30px;
+}
+
+.service-card,.product-card{
+background:rgba(255,255,255,0.05);
+padding:35px;
+border-radius:28px;
+border:1px solid rgba(255,255,255,0.08);
+transition:0.5s;
+backdrop-filter:blur(20px);
+}
+
+.service-card:hover,.product-card:hover{
+transform:translateY(-12px);
+border-color:rgba(249,115,22,0.4);
+}
+
+.service-card h3,.product-card h3{
+font-size:26px;
+margin-bottom:15px;
+color:#F97316;
+}
+
+.service-card p,.product-card p{
+line-height:1.8;
+color:rgba(255,255,255,0.72);
+}
+
+.product-card img{
+width:100%;
+height:250px;
+object-fit:cover;
+border-radius:20px;
+margin-bottom:20px;
+}
+
+.contact-box{
+background:linear-gradient(135deg,#F97316,#FDBA74);
+padding:70px;
+border-radius:35px;
+text-align:center;
+color:#07111F;
+}
+
+.contact-box h2{
+font-size:55px;
+margin-bottom:20px;
+}
+
+footer{
+padding:50px 8%;
+text-align:center;
+background:#040B14;
+border-top:1px solid rgba(255,255,255,0.08);
+}
+
+.float-btn{
+position:fixed;
+bottom:25px;
+right:25px;
+background:#25D366;
+width:65px;
+height:65px;
+border-radius:50%;
+display:flex;
+align-items:center;
+justify-content:center;
+font-size:32px;
+text-decoration:none;
+z-index:999;
+box-shadow:0 10px 40px rgba(0,0,0,0.4);
+}
+
+@media(max-width:950px){
+
+nav ul{
+display:none;
+}
+
+.hero-container{
+grid-template-columns:1fr;
+}
+
+.hero h1{
+font-size:52px;
+}
+
+.section-title h2,
+.contact-box h2{
+font-size:38px;
+}
+
+}
+</style>
+</head>
+
+<body>
+
+<div class="top-disclaimer">
+JP INFOTECH is an independent laptop & tech store. We are NOT authorised or affiliated with any laptop or technology brand.
+</div>
+
+<nav>
+<div class="logo">JP <span>INFOTECH</span></div>
+
+<ul>
+<li><a href="#services">Services</a></li>
+<li><a href="#products">Products</a></li>
+<li><a href="#reviews">Reviews</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+</nav>
+
+<section class="hero">
+<div class="hero-container">
+
+<div>
+<div class="badge">PREMIUM TECH STORE — AHMEDABAD</div>
+
+<h1>
+Royal <span>Laptop</span><br>
+Experience
+</h1>
+
+<p>
+Premium refurbished laptops, SSD upgrades, RAM upgrades, gaming setups, workstation devices, accessories, and professional technical support with luxury customer experience.
+</p>
+
+<div class="hero-buttons">
+<a href="tel:+919904466887" class="btn1">📞 Call Now</a>
+
+<a href="https://wa.me/919904466887?text=Hello%20JP%20INFOTECH%2C%20I%20am%20interested%20in%20your%20premium%20laptops%20and%20services.%20Please%20share%20details." class="btn2" target="_blank">💬 WhatsApp</a>
+</div>
+</div>
+
+<div class="hero-image">
+<img src="https://images.unsplash.com/photo-1496181133206-80ce9b88a853?q=80&w=1200&auto=format&fit=crop">
+</div>
+
+</div>
+</section>
+
+<section id="services">
+
+<div class="section-title">
+<h2>Premium Services</h2>
+<p>Professional services for laptops, upgrades, performance optimization, and premium technical support.</p>
+</div>
+
+<div class="services-grid">
+
+<div class="service-card">
+<h3>💻 Laptop Sales</h3>
+<p>Premium refurbished business laptops available at ready stock.</p>
+</div>
+
+<div class="service-card">
+<h3>⚡ SSD Upgrade</h3>
+<p>Boost laptop speed and overall performance with premium SSD upgrades.</p>
+</div>
+
+<div class="service-card">
+<h3>🚀 RAM Upgrade</h3>
+<p>Improve multitasking performance with professional RAM upgrade services.</p>
+</div>
+
+<div class="service-card">
+<h3>🛠 Device Optimization</h3>
+<p>Performance tuning and optimization services for smooth workflow.</p>
+</div>
+
+<div class="service-card">
+<h3>🎮 Gaming Setup</h3>
+<p>Gaming laptops and accessories with premium support guidance.</p>
+</div>
+
+<div class="service-card">
+<h3>🧹 Internal Cleaning</h3>
+<p>Professional laptop cleaning to improve cooling and durability.</p>
+</div>
+
+</div>
+</section>
+
+<section id="products">
+
+<div class="section-title">
+<h2>Featured Laptop Series</h2>
+<p>Premium business and professional laptops available in stock.</p>
+</div>
+
+<div class="product-grid">
+
+<div class="product-card">
+<img src="https://images.unsplash.com/photo-1525547719571-a2d4ac8945e2?q=80&w=1200&auto=format&fit=crop">
+<h3>Dell Latitude</h3>
+<p>Professional business laptops with premium durability and performance.</p>
+</div>
+
+<div class="product-card">
+<img src="https://images.unsplash.com/photo-1593642632823-8f785ba67e45?q=80&w=1200&auto=format&fit=crop">
+<h3>HP EliteBook</h3>
+<p>Elegant premium laptops perfect for office and business usage.</p>
+</div>
+
+<div class="product-card">
+<img src="https://images.unsplash.com/photo-1517336714739-489689fd1ca8?q=80&w=1200&auto=format&fit=crop">
+<h3>Lenovo ThinkPad</h3>
+<p>Reliable premium laptops with excellent keyboard and battery life.</p>
+</div>
+
+</div>
+</section>
+
+<section id="why">
+
+<div class="section-title">
+<h2>Why Choose JP INFOTECH</h2>
+<p>Transparent guidance, premium products, and customer-focused support experience.</p>
+</div>
+
+<div class="services-grid">
+
+<div class="service-card">
+<h3>⭐ Trusted Experience</h3>
+<p>Trusted by customers for genuine products and transparent recommendations.</p>
+</div>
+
+<div class="service-card">
+<h3>💎 Premium Quality</h3>
+<p>Clean condition refurbished laptops with excellent overall performance.</p>
+</div>
+
+<div class="service-card">
+<h3>⚙ Professional Support</h3>
+<p>Professional support and upgrade services for business and personal users.</p>
+</div>
+
+</div>
+</section>
+
+<section id="reviews">
+
+<div class="section-title">
+<h2>Customer Reviews</h2>
+<p>Customer satisfaction and premium support experience.</p>
+</div>
+
+<div class="services-grid">
+
+<div class="service-card">
+<h3>★★★★★</h3>
+<p>Excellent laptop condition and very genuine seller experience.</p>
+</div>
+
+<div class="service-card">
+<h3>★★★★★</h3>
+<p>SSD upgrade made my laptop super fast. Highly recommended.</p>
+</div>
+
+<div class="service-card">
+<h3>★★★★★</h3>
+<p>Professional support and premium refurbished laptops at good pricing.</p>
+</div>
+
+</div>
+</section>
+
+<section id="contact">
+
+<div class="contact-box">
+<h2>Visit JP INFOTECH</h2>
+
+<p style="font-size:20px;line-height:2;">
+102 Rudra Complex Near Kalyan Jewellers Ambawadi Ahmedabad
+</p>
+
+<div class="hero-buttons" style="justify-content:center;margin-top:30px;">
+<a href="tel:+919904466887" class="btn1">📞 Call</a>
+
+<a href="https://wa.me/919904466887?text=Hello%20JP%20INFOTECH%2C%20I%20am%20interested%20in%20your%20premium%20laptops%20and%20services.%20Please%20share%20details." class="btn2" target="_blank">💬 WhatsApp</a>
+</div>
+
+</div>
+</section>
+
+<footer>
+
+<h2 style="color:#F97316;margin-bottom:20px;">
+JP INFOTECH
+</h2>
+
+<p style="line-height:2;color:rgba(255,255,255,0.72);max-width:1000px;margin:auto;">
+JP INFOTECH is an independent local laptop and technology store. We are NOT an authorised service center, dealer, representative, or affiliate of Dell, HP, Lenovo, Apple, Asus, Acer, Microsoft, or any other technology brand.
+</p>
+
+</footer>
+
+<a href="https://wa.me/919904466887?text=Hello%20JP%20INFOTECH%2C%20I%20am%20interested%20in%20your%20premium%20laptops%20and%20services.%20Please%20share%20details." class="float-btn" target="_blank">💬</a>
+
+</body>
+</html>
